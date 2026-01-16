@@ -1,7 +1,5 @@
-"""
+
 AI-Driven Patrolling & Bandobast Automation System
-Single-file reference implementation for screening task
-"""
 
 # ------------------ IMPORTS ------------------
 from fastapi import FastAPI, UploadFile, File
